@@ -1,0 +1,1457 @@
+# AntiSpoof - Translatable & Keybind Mod Signatures
+translatable-keys:
+  enabled: true
+  mode: SIGN
+  timeout-ticks: 100
+  max-retries: 2
+  max-ready-wait-ticks: 600
+  kick-on-timeout: true
+  timeout-kick-message: "&cKiểm tra client bị hết thời gian chờ (timeout). Vui lòng vào lại!"
+  check:
+    max-line-length: 10000
+  mods:
+    meteor:
+      enabled: true
+      type: TRANSLATE
+      mode: SIGN
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      keys:
+        - "key.meteor-client.open-gui"
+        - "category.meteor-client"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Meteor Client"
+    wurst:
+      enabled: true
+      type: TRANSLATE
+      mode: SIGN
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      keys:
+        - "key.wurst.zoom"
+        - "description.wurst.hack.killaura"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Wurst"
+    baritone:
+      enabled: true
+      type: TRANSLATE
+      mode: SIGN
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      keys:
+        - "key.baritone.prefix"
+      punishments: []
+    litematica:
+      enabled: true
+      type: TRANSLATE
+      mode: SIGN
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      keys:
+        - "litematica.gui.title.main_menu"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Litematica"
+    freecam:
+      enabled: true
+      type: TRANSLATE
+      mode: SIGN
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      keys:
+        - "key.freecam.toggle"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Freecam"
+    xray:
+      enabled: true
+      type: TRANSLATE
+      mode: SIGN
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      keys:
+        - "xray.config.title"
+      punishments: []
+    modmenu:
+      enabled: true
+      type: TRANSLATE
+      mode: SIGN
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      keys:
+        - "modmenu.title"
+      punishments: []
+    sodium:
+      enabled: true
+      type: TRANSLATE
+      mode: SIGN
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      keys:
+        - "sodium.options.pages.general"
+      punishments: []
+    cloth-config:
+      enabled: true
+      type: TRANSLATE
+      mode: SIGN
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      keys:
+        - "text.cloth-config.save_and_done"
+      punishments: []
+    fabric-api:
+      enabled: true
+      type: TRANSLATE
+      mode: SIGN
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      keys:
+        - "fabric-resource-loader-v0.title"
+      punishments: []
+    meteor-2:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "key.meteor-client.open-commands"
+        - "meteor.key.open-commands"
+        - "modules.meteor-client.speed"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Meteor Client"
+    xray-2:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: false
+      keys:
+        - "xray.gui.add_blocks"
+      punishments: []
+    accurateblockplacement:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "text.autoconfig.accurateblockplacement.title"
+        - "net.clayborn.accurateblockplacement.togglevanillaplacement"
+      punishments: []
+    auto-armor:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.epitex.toggle_auto_armor"
+        - "key.category.epitex.category_auto_armor"
+      punishments: []
+    auto-eat:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.category.autoeat.main"
+      punishments: []
+    auto-elytra:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "title.autoelytra.config"
+      punishments: []
+    auto-mace-swap:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.maceswap.elytra"
+      punishments: []
+    auto-sheild-breaker:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "mod.autoshieldbreaker.name"
+      punishments: []
+    auto-tool-swap:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "toolswap.configuration.title"
+      punishments: []
+    auto-use-totem:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "category.auto-totem"
+      punishments: []
+    autoattack:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.autoattack.afkAttack"
+      punishments: []
+    autoswitch:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.autoswitch.toggle"
+      punishments: []
+    autotools:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.autotools.get_tool"
+      punishments: []
+    autototemlight:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.autototemlight.totem_swap"
+      punishments: []
+    autocart:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.autocart.activate"
+      punishments: []
+    autoclicker-fabric:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "autoclicker-fabric.hud.holding"
+      punishments: []
+    autofish:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.autofish.open_gui"
+      punishments: []
+    axiom:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "axiom.keybind"
+        - "axiom.tool.melt"
+      punishments: []
+    betterhitreg:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.category.betterhitreg.hitreg"
+      punishments: []
+    bettermaceswap:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "category.bettermaceswap.general"
+      punishments: []
+    bridging-mod:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.category.bridgingmod.category"
+      punishments: []
+    camera-enhancements:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "camenh.config.title"
+      punishments: []
+    camera-tweaks:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "category.cameratweaks.cameratweaks"
+      punishments: []
+    camerautils:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "gui.camerautils.zoom.title"
+      punishments: []
+    cart-core:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.cartcore.crossbowcart"
+      punishments: []
+    cheatutils:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "category.zergatul.cheatutils"
+        - "key.category.cheatutils.common"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8CheatUtils"
+    chest-finder:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.chestfinder.gui"
+      punishments: []
+    chest-tracker:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.chesttracker.open_gui"
+      punishments: []
+    client-spoof:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "clientspoofer.options.title"
+      punishments: []
+    combat-plus:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "gamerule.category.combat-plus"
+      punishments: []
+    combatify:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "text.config.combatify-general.option.autoAttackAllowed"
+      punishments: []
+    commandkeys:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.commandkeys.main"
+      punishments: []
+    crash-assistant:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "warnings.codex_crash_assistant_comment"
+        - "commands.crash_command_done"
+      punishments: []
+    crystal-core:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "key.crystalcore.toggle"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Crystal Core"
+    dokko-s-hotbar-optimizer:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "text.dho.config.screen"
+        - "setting.dho.enabled"
+      punishments: []
+    easierchests:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.easierchests.sortchest"
+      punishments: []
+    elytra-chestplate-swapping:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "Elytra-Chestplate Swapping"
+      punishments: []
+    elytraswapplus:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.elytraswapplus.swap"
+      punishments: []
+    ethanol-backdoor:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "Ethanol"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Ethanol Backdoor"
+    exploitpreventer:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "exploitpreventer.disclaimer.title"
+        - "exploitpreventer.disclaimer.content"
+      punishments: []
+    faster-block-placement:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.categories.fasterblockplacement"
+      punishments: []
+    fire-client:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "key.category.fireclient"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Fire Client"
+    flashback:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.category.flashback.keybind"
+        - "flashback.option.recording"
+      punishments: []
+    freecam-fork:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "key.category.fcam.freecam"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Freecam"
+    full-brightness-toggle:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "fullbrightnesstoggle.key.togglebrightness"
+      punishments: []
+    gamma-utils-fullbright:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "effect.gammautils.dim"
+        - "key.gammautils.maxGamma"
+      punishments: []
+    glazed-client:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "key.glazed.activate-key"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Glazed Client"
+    global-macros:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "text.globalmacros.title"
+      punishments: []
+    hcscr:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.category.hcscr.root"
+      punishments: []
+    hitrange:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.category.hitrange.key"
+      punishments: []
+    hypnotic-client:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "key.hypnotic-client.open-click-gui"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Hypnotic Client"
+    in-gameaccountswitcher:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "ias.title"
+      punishments: []
+    invmove:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "keycategory.invmove"
+      punishments: []
+    inventory-control-tweaks:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.inventory_control_tweaks.drag_out_of_inventory_modifier"
+      punishments: []
+    inventorytabs:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.inventory_tabs.key.next_tab"
+      punishments: []
+    jex-client:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "jex.name"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Jex Client"
+    keepthatinventoryopen-move-in-gui:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "text.keepthatinventoryopen.settings"
+        - "options.keepthatinventoryopen.enabled"
+      punishments: []
+    kenzo-hack-client:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "effect.hack_client_mod.landinghack"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Kenzo Hack Client"
+    killaura:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "gui.killaura.cooldown"
+      punishments: []
+    language-translator-mod:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "eplt.create.language.name"
+      punishments: []
+    litematica-2:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "litematica.gui.button.change_menu.to_main_menu"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Litematica"
+    malilib-litematica-core:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "malilib.gui.title.debug"
+      punishments: []
+    mace-attack-assistance:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.category.mace_attack_assistance"
+        - "config.mace_attack_assistance.title"
+      punishments: []
+    macecore:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.maceutils.swordswap"
+      punishments: []
+    madxray-hacks:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.categories.madxray"
+      punishments: []
+    map-link:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "maplink.category.minimap"
+      punishments: []
+    meteorist:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "modMenu.descriptionTranslation.meteorist"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Meteorist"
+    mini-hacks:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "gui.hacksfab.hack.button_one_shot"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Mini Hacks"
+    multi-key-bindings:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "multi.toggle.key.attack"
+      punishments: []
+    my-hack-client:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "key.hack_client_mod.myhackkey"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8My Hack Client"
+    netherbedrockcracker:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "commands.nbc:crack.started"
+      punishments: []
+    nicewurst:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "key.wurst.windchargekey"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8NiceWurst"
+    no-delay-mod:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.nodelaymod.toggle_ndo"
+        - "key.nodelaymod.category"
+      punishments: []
+    no-jump-delay:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "text.autoconfig.nojumpdelay.title"
+        - "com.kadalyst.nojumpdelay.toggleMod"
+      punishments: []
+    omniscience-invisibility-revealer:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.category.omniscience"
+      punishments: []
+    paradiseclient:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "Open paradise command"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Paradise Client"
+    pixel-minimap:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.minimap2.show_map"
+      punishments: []
+    player-highlighter:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.playerhighlighter.toggle"
+      punishments: []
+    playeresp:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "category.playeresp.main"
+      punishments: []
+    precise-block-placing:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.preciseblockplacing.toggle_enabled"
+      punishments: []
+    pro-placer:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.proplacer.fast_placement"
+        - "key.category.proplacer.main"
+      punishments: []
+    projectile-trajectory-preview:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "ptp.config.trajectory_color"
+      punishments: []
+    quickhotkeys:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.glitchifyed.quick_hotkeys.equip_totem"
+      punishments: []
+    reach-circle:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "text.autoconfig.reach_circles.title"
+      punishments: []
+    rebrand:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "text.autoconfig.rebrand.title"
+      punishments: []
+    replay-mod:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.record.desc"
+        - "end.marker"
+      punishments: []
+    schematic-printer:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "schematic.key.toggle"
+      punishments: []
+    see-through-lava:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "text.autoconfig.seethroughlava.title"
+      punishments: []
+    seedfinder:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "generator:seedfindermod:seed_finder_world"
+      punishments: []
+    shield-breaker:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.shieldbreaker.open_gui"
+      punishments: []
+    shield-status:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.category.walksy.key"
+      punishments: []
+    shoulder-surfing-reloaded:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.shouldersurfing.free_look"
+        - "key.shouldersurfing.swap_shoulder"
+      punishments: []
+    simple-auto-attack:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "text.autoconfig.simple_auto_attack.title"
+      punishments: []
+    slotswap:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.slotswap.swap"
+      punishments: []
+    smartblockplacement:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.smartblockplacement.switch_smart_placement"
+        - "text.smartblockplacement.enabled_smart_placement"
+      punishments: []
+    spawn-radar:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.category.spawn_radar.title"
+      punishments: []
+    spear-core:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.spearcore.roll"
+      punishments: []
+    speedhack:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.speedhack.decrease"
+      punishments: []
+    spoofing-translation:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.antispoof.translate"
+      punishments: []
+    toros-auto-attack:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.autoattack.auto_attack_toggle"
+        - "key.category.minecraft.autoattack"
+      punishments: []
+    trajectory-estimation:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "tje.config.gui.title"
+      punishments: []
+    tweakermore:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "tweakermore.hotkeys.category.main"
+      punishments: []
+    uiutils-classic:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "Restore Screen"
+      punishments: []
+    uiutils-latest:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "Restore Screen ID: \"default\""
+      punishments: []
+    vanillafail:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "item.minecraft.bone"
+      punishments: []
+    viafabricplus:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "base.viafabricplus.on"
+        - "base.viafabricplus.off"
+      punishments: []
+    visible-shield-cooldown:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "config.visible_shield_cd.title"
+      punishments: []
+    visiblebarriers:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "category.visiblebarriers"
+      punishments: []
+    voyagermap:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "worldmap.title"
+      punishments: []
+    wallhack:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "key.categories.wallhack"
+      punishments: []
+    wave-client:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "key.category.wave-client.wave-client"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8Wave Client"
+    world-preview:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "world_preview.preview.title-full"
+      punishments: []
+    worldedit-cui:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "cui.menu.toggle"
+      punishments: []
+    xaeros-minimap:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "gui.xaero_OK"
+        - "gui.xaero_on"
+        - "gui.xaero_minimap_settings"
+      punishments: []
+    xaeros-world-map:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "gui.xaero_off"
+      punishments: []
+    gavinsmod:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "gavinsmod.mod.tracer.chest"
+      punishments: []
+    xaeros-map-chest-tracker-integration:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: false
+      log-only: true
+      keys:
+        - "xaeros-map-chest-tracker-integration.noMinimapFound.message"
+      punishments: []
+    thunderhack:
+      enabled: true
+      type: TRANSLATE
+      mode: BOTH
+      notify-staff: true
+      discord-alert: true
+      punish: true
+      log-only: false
+      keys:
+        - "descriptions.combat.aura"
+      punishments:
+        - "banip %player% 15m &4Vui Lòng Xóa &8ThunderHack"

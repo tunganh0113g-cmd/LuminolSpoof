@@ -1,0 +1,49 @@
+# AntiSpoof - Prefix, Alerts & Messages
+prefix: "<gradient:#00E8FF:#F500EE><b>[AntiSpoof]<reset>"
+prefix_2: "<gradient:#00E8FF:#F500EE><b>[AntiSpoof]<reset>"
+
+alerts:
+  consistent: true
+  enabled-message: "%prefix_2% <green>Alerts enabled.<gray> You'll now receive AntiSpoof notifications."
+  disabled-message: "%prefix_2% <yellow>Alerts disabled.<gray> Use <white>/%command% alerts</white> to turn them back on."
+  flag-format: "%prefix% &e%player% flagged! &c%reason%"
+  multi-flag-format: "%prefix% &e%player% has multiple violations: &c%reasons%"
+
+# Default alert/discord messages per check (override directly in config.yml if desired)
+messages:
+  no-brand-check:
+    alert-message: "%prefix% &e%player% flagged! &cNo client brand detected"
+    discord-message: "%player% flagged! No client brand detected"
+  vanillaspoof-check:
+    alert-message: "%prefix% &e%player% flagged! &cVanilla brand with extra channels (%channels%)"
+    discord-message: "%player% flagged! Vanilla spoof (%channels%)"
+  non-vanilla-check:
+    alert-message: "%prefix% &e%player% flagged! &cNon-vanilla client (%brand%)"
+    discord-message: "%player% flagged! Non-vanilla client (%brand%)"
+  unknown-brand-check:
+    alert-message: "%prefix% &e%player% flagged! &cUnknown client brand (%brand%)"
+    discord-message: "%player% flagged! Unknown brand (%brand%)"
+  blocked-channels:
+    alert-message: "%prefix% &e%player% flagged! &cBlocked channel: %channel%"
+    discord-message: "%player% flagged! Blocked channel: %channel%"
+  channel-whitelist:
+    alert-message: "%prefix% &e%player% flagged! &cNon-whitelisted channel: %channel%"
+    discord-message: "%player% flagged! Non-whitelisted channel: %channel%"
+  geyser-spoof-check:
+    alert-message: "%prefix% &e%player% flagged! &cGeyser/Bedrock spoof detected"
+    discord-message: "%player% flagged! Geyser spoof"
+  blocked-virtual-hosts:
+    alert-message: "%prefix% &e%player% flagged! &cBlocked virtual host: %host%"
+    discord-message: "%player% flagged! Blocked virtual host: %host%"
+  resource-pack-spoof-check:
+    alert-message: "%prefix% &e%player% flagged! &cResource-Pack Spoofer detected (%reason%)"
+    discord-message: "%player% flagged! Resource-Pack Spoofer (%reason%)"
+  key-spoof-probe:
+    alert-message: "%prefix% &e%player% flagged! &cKey Spoof detected (%reason%)"
+    discord-message: "%player% flagged! Key Spoof (%reason%)"
+  command-book:
+    alert-message: "%prefix% &e%player% flagged! &cCommand-book verification blocked"
+    discord-message: "%player% flagged! Command-book blocked"
+  asset-probe-declined:
+    alert-message: "%prefix% &e%player% flagged! &cDeclined required verification resource pack"
+    discord-message: "%player% flagged! Declined verification resource pack"

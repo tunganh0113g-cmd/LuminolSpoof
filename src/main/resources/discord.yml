@@ -1,0 +1,4 @@
+# AntiSpoof - Discord Webhook Settings
+discord:
+  enabled: false
+  webhook-url: ""

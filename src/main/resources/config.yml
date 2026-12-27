@@ -1,0 +1,107 @@
+# AntiSpoof 1.5.0 - Main Configuration (by chauw9)
+# Split configs: config.yml | discord.yml | key.yml | message.yml | brand-channel.yml
+
+debug: false
+delay-in-seconds: 2
+check-mode: SAFE
+lpx-sign-patch: false
+weird-server-software: false
+
+packet-events:
+  re-encode-by-default: false
+
+logs:
+  enabled: true
+  always: false
+
+surge-guard:
+  enabled: true
+  joins-per-window: 15
+  window-seconds: 5
+  action: DELAY
+
+no-brand-check:
+  enabled: true
+  discord-alert: true
+  punish: false
+  punishments: []
+
+vanillaspoof-check:
+  enabled: true
+  discord-alert: true
+  punish: false
+  punishments: []
+
+non-vanilla-check:
+  enabled: false
+  discord-alert: true
+  punish: false
+  punishments: []
+
+unknown-brand-check:
+  enabled: true
+  discord-alert: true
+  punish: false
+  punishments: []
+
+blocked-channels:
+  enabled: true
+  discord-alert: true
+  punish: false
+  punishments: []
+
+channel-whitelist:
+  enabled: false
+  discord-alert: true
+  punish: false
+  punishments: []
+
+geyser-spoof-check:
+  enabled: true
+  discord-alert: true
+  punish: false
+  punishments: []
+
+blocked-virtual-hosts:
+  enabled: true
+  discord-alert: true
+  punish: false
+  hosts: []
+  punishments: []
+
+anvil-probe:
+  enabled: true
+
+limbo:
+  world: ""
+  x: 0.0
+  y: 0.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
+
+lunar:
+  enabled: true
+  spoof-check:
+    enabled: true
+  blocked-mods: []
+
+feather:
+  enabled: true
+  spoof-check:
+    enabled: true
+  blocked-mods: []
+
+badlion:
+  enabled: true
+  spoof-check:
+    enabled: true
+  blocked-mods: []
+
+labymod:
+  enabled: true
+  spoof-check:
+    enabled: true
+  disabled-addons: []
+
+

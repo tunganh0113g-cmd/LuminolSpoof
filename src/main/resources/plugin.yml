@@ -1,0 +1,33 @@
+name: AntiSpoof
+version: 1.5.0
+description: Modern packet-level client verification, spoof detection, and staff tooling.
+api-version: '1.20'
+folia-supported: true
+author: chauw9
+main: com.chauw9.core.AntiSpoofPlugin
+depend:
+  - packetevents
+softdepend:
+  - Plan
+  - LPX
+  - ProtocolLib
+  - ProtocolSupport
+  - ViaVersion
+  - ViaBackwards
+  - ViaRewind
+  - 'Geyser-Spigot'
+  - PlaceholderAPI
+  - LiteBans
+  - PunishmentX
+  - GrimAC
+  - floodgate
+  - FeatherServerAPI
+  - BadlionClientModAPI
+  - LabyModServerAPI
+  - LabyModAPI
+
+commands:
+  antispoof:
+    description: AntiSpoof administrative and inspection commands.
+    aliases: [as]
+    usage: /<command> <subcommand>
